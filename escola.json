@@ -1804,8 +1804,8 @@
     "dia": "Quarta",
     "horario": "10:45 as 11:35",
     "disciplina": "CIÊNCIAS",
-    "professor": "SEM PROFESSOR",
-    "matricula_professor": "N/A"
+    "professor": "ALVARO",
+    "matricula_professor": "23394978/2"
   },
   {
     "turma": "802",
@@ -1820,8 +1820,8 @@
     "dia": "Sexta",
     "horario": "10:45 as 11:35",
     "disciplina": "CIÊNCIAS",
-    "professor": "SEM PROFESSOR",
-    "matricula_professor": "N/A"
+    "professor": "ALVARO",
+    "matricula_professor": "23394978/2"
   },
   {
     "turma": "802",
@@ -1844,8 +1844,8 @@
     "dia": "Quarta",
     "horario": "11:35 as 12:25",
     "disciplina": "CIÊNCIAS",
-    "professor": "SEM PROFESSOR",
-    "matricula_professor": "N/A"
+    "professor": "ALVARO",
+    "matricula_professor": "23394978/2"
   },
   {
     "turma": "802",
@@ -1860,8 +1860,8 @@
     "dia": "Sexta",
     "horario": "11:35 as 12:25",
     "disciplina": "CIÊNCIAS",
-    "professor": "SEM PROFESSOR",
-    "matricula_professor": "N/A"
+    "professor": "ALVARO",
+    "matricula_professor": "23394978/2"
   },
   {
     "turma": "802",
@@ -2580,8 +2580,8 @@
     "dia": "Terca",
     "horario": "14:55 as 15:45",
     "disciplina": "BIOLOGIA",
-    "professor": "SEM PROFESSOR",
-    "matricula_professor": "N/A"
+    "professor": "ALVARO",
+    "matricula_professor": "23394978/2"
   },
   {
     "turma": "1001",
@@ -2620,8 +2620,8 @@
     "dia": "Terca",
     "horario": "15:45 as 16:35",
     "disciplina": "BIOLOGIA",
-    "professor": "SEM PROFESSOR",
-    "matricula_professor": "N/A"
+    "professor": "ALVARO",
+    "matricula_professor": "23394978/2"
   },
   {
     "turma": "1001",
@@ -2868,8 +2868,8 @@
     "dia": "Terca",
     "horario": "13:00 as 13:50",
     "disciplina": "BIOLOGIA",
-    "professor": "SEM PROFESSOR",
-    "matricula_professor": "N/A"
+    "professor": "ALVARO",
+    "matricula_professor": "23394978/2"
   },
   {
     "turma": "1002",
@@ -2908,8 +2908,8 @@
     "dia": "Terca",
     "horario": "13:50 as 14:40",
     "disciplina": "BIOLOGIA",
-    "professor": "SEM PROFESSOR",
-    "matricula_professor": "N/A"
+    "professor": "ALVARO",
+    "matricula_professor": "23394978/2"
   },
   {
     "turma": "1002",
@@ -4182,6 +4182,198 @@
     "disciplina": "CF LÍNGUA PORTUGUESA",
     "professor": "FRANCISCO",
     "matricula_professor": "09580275"
+  },
+  {
+    "turma": "ARTTEC01",
+    "dia": "Sexta",
+    "horario": "07:50 as 08:40",
+    "disciplina": "ATIVIDADES PARA O DESENVOLVIMENTO TECNOLÓGICO",
+    "professor": "ALOCAÇÃO",
+    "matricula_professor": "55555551"
+  },
+  {
+    "turma": "ARTTEC01",
+    "dia": "Sabado",
+    "horario": "07:50 as 08:40",
+    "disciplina": "ATIVIDADES PARA O DESENVOLVIMENTO TECNOLÓGICO",
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
+  },
+  {
+    "turma": "ARTTEC01",
+    "dia": "Sexta",
+    "horario": "08:40 as 09:30",
+    "disciplina": "ATIVIDADES PARA O DESENVOLVIMENTO TECNOLÓGICO",
+    "professor": "ALOCAÇÃO",
+    "matricula_professor": "55555551"
+  },
+  {
+    "turma": "ARTTEC01",
+    "dia": "Sabado",
+    "horario": "08:40 as 09:30",
+    "disciplina": "ATIVIDADES PARA O DESENVOLVIMENTO TECNOLÓGICO",
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
+  },
+  {
+    "turma": "ARTTEC01",
+    "dia": "Sexta",
+    "horario": "09:30 as 10:20",
+    "disciplina": "ATIVIDADES PARA O DESENVOLVIMENTO TECNOLÓGICO",
+    "professor": "ALOCAÇÃO",
+    "matricula_professor": "55555551"
+  },
+  {
+    "turma": "ARTTEC01",
+    "dia": "Sabado",
+    "horario": "09:30 as 10:20",
+    "disciplina": "ATIVIDADES PARA O DESENVOLVIMENTO TECNOLÓGICO",
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
+  },
+  {
+    "turma": "ARTTEC01",
+    "dia": "Sexta",
+    "horario": "10:20 as 11:10",
+    "disciplina": "ATIVIDADES PARA O DESENVOLVIMENTO TECNOLÓGICO",
+    "professor": "ALOCAÇÃO",
+    "matricula_professor": "55555551"
+  },
+  {
+    "turma": "ARTTEC01",
+    "dia": "Sabado",
+    "horario": "10:20 as 11:10",
+    "disciplina": "ATIVIDADES PARA O DESENVOLVIMENTO TECNOLÓGICO",
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
+  },
+  {
+    "turma": "ARTTEC01",
+    "dia": "Sexta",
+    "horario": "11:10 as 12:00",
+    "disciplina": "ATIVIDADES PARA O DESENVOLVIMENTO TECNOLÓGICO",
+    "professor": "ALOCAÇÃO",
+    "matricula_professor": "55555551"
+  },
+  {
+    "turma": "ARTTEC01",
+    "dia": "Sabado",
+    "horario": "11:10 as 12:00",
+    "disciplina": "ATIVIDADES PARA O DESENVOLVIMENTO TECNOLÓGICO",
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
+  },
+  {
+    "turma": "ARTTEC01",
+    "dia": "Sexta",
+    "horario": "12:00 as 12:50",
+    "disciplina": "ATIVIDADES PARA O DESENVOLVIMENTO TECNOLÓGICO",
+    "professor": "ALOCAÇÃO",
+    "matricula_professor": "55555551"
+  },
+  {
+    "turma": "ARTTEC01",
+    "dia": "Sabado",
+    "horario": "12:00 as 12:50",
+    "disciplina": "ATIVIDADES PARA O DESENVOLVIMENTO TECNOLÓGICO",
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
+  },
+  {
+    "turma": "ARTTEC01",
+    "dia": "Sexta",
+    "horario": "12:50 as 13:40",
+    "disciplina": "ATIVIDADES PARA O DESENVOLVIMENTO TECNOLÓGICO",
+    "professor": "ALOCAÇÃO",
+    "matricula_professor": "55555551"
+  },
+  {
+    "turma": "ARTTEC01",
+    "dia": "Sabado",
+    "horario": "12:50 as 13:40",
+    "disciplina": "ATIVIDADES PARA O DESENVOLVIMENTO TECNOLÓGICO",
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
+  },
+  {
+    "turma": "ARTTEC01",
+    "dia": "Sexta",
+    "horario": "13:40 as 14:30",
+    "disciplina": "ATIVIDADES PARA O DESENVOLVIMENTO TECNOLÓGICO",
+    "professor": "ALOCAÇÃO",
+    "matricula_professor": "55555551"
+  },
+  {
+    "turma": "ARTTEC01",
+    "dia": "Sabado",
+    "horario": "13:40 as 14:30",
+    "disciplina": "ATIVIDADES PARA O DESENVOLVIMENTO TECNOLÓGICO",
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
+  },
+  {
+    "turma": "ARTTEC01",
+    "dia": "Sexta",
+    "horario": "14:30 as 15:20",
+    "disciplina": "ATIVIDADES PARA O DESENVOLVIMENTO TECNOLÓGICO",
+    "professor": "ALOCAÇÃO",
+    "matricula_professor": "55555551"
+  },
+  {
+    "turma": "ARTTEC01",
+    "dia": "Sabado",
+    "horario": "14:30 as 15:20",
+    "disciplina": "ATIVIDADES PARA O DESENVOLVIMENTO TECNOLÓGICO",
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
+  },
+  {
+    "turma": "ARTTEC01",
+    "dia": "Sexta",
+    "horario": "15:20 as 16:10",
+    "disciplina": "ATIVIDADES PARA O DESENVOLVIMENTO TECNOLÓGICO",
+    "professor": "ALOCAÇÃO",
+    "matricula_professor": "55555551"
+  },
+  {
+    "turma": "ARTTEC01",
+    "dia": "Sabado",
+    "horario": "15:20 as 16:10",
+    "disciplina": "ATIVIDADES PARA O DESENVOLVIMENTO TECNOLÓGICO",
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
+  },
+  {
+    "turma": "ARTTEC01",
+    "dia": "Sexta",
+    "horario": "16:10 as 17:00",
+    "disciplina": "ATIVIDADES PARA O DESENVOLVIMENTO TECNOLÓGICO",
+    "professor": "ALOCAÇÃO",
+    "matricula_professor": "55555551"
+  },
+  {
+    "turma": "ARTTEC01",
+    "dia": "Sabado",
+    "horario": "16:10 as 17:00",
+    "disciplina": "ATIVIDADES PARA O DESENVOLVIMENTO TECNOLÓGICO",
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
+  },
+  {
+    "turma": "ARTTEC01",
+    "dia": "Sexta",
+    "horario": "17:00 as 17:50",
+    "disciplina": "ATIVIDADES PARA O DESENVOLVIMENTO TECNOLÓGICO",
+    "professor": "ALOCAÇÃO",
+    "matricula_professor": "55555551"
+  },
+  {
+    "turma": "ARTTEC01",
+    "dia": "Sabado",
+    "horario": "17:00 as 17:50",
+    "disciplina": "ATIVIDADES PARA O DESENVOLVIMENTO TECNOLÓGICO",
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
   },
   {
     "turma": "EJA1",
@@ -4870,5 +5062,197 @@
     "disciplina": "PROJETO DE VIDA",
     "professor": "ROBERTO",
     "matricula_professor": "09610254"
+  },
+  {
+    "turma": "SALARECSR02",
+    "dia": "Segunda",
+    "horario": "13:00 as 13:50",
+    "disciplina": "ATENDIMENTO EDUCACIONAL ESPECIALIZADO",
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
+  },
+  {
+    "turma": "SALARECSR02",
+    "dia": "Quinta",
+    "horario": "13:00 as 13:50",
+    "disciplina": "ATENDIMENTO EDUCACIONAL ESPECIALIZADO",
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
+  },
+  {
+    "turma": "SALARECSR02",
+    "dia": "Segunda",
+    "horario": "13:50 as 14:40",
+    "disciplina": "ATENDIMENTO EDUCACIONAL ESPECIALIZADO",
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
+  },
+  {
+    "turma": "SALARECSR02",
+    "dia": "Quinta",
+    "horario": "13:50 as 14:40",
+    "disciplina": "ATENDIMENTO EDUCACIONAL ESPECIALIZADO",
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
+  },
+  {
+    "turma": "SALARECSR02",
+    "dia": "Segunda",
+    "horario": "14:55 as 15:45",
+    "disciplina": "ATENDIMENTO EDUCACIONAL ESPECIALIZADO",
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
+  },
+  {
+    "turma": "SALARECSR02",
+    "dia": "Quinta",
+    "horario": "14:55 as 15:45",
+    "disciplina": "ATENDIMENTO EDUCACIONAL ESPECIALIZADO",
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
+  },
+  {
+    "turma": "SALARECSR02",
+    "dia": "Segunda",
+    "horario": "15:45 as 16:35",
+    "disciplina": "ATENDIMENTO EDUCACIONAL ESPECIALIZADO",
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
+  },
+  {
+    "turma": "SALARECSR02",
+    "dia": "Quinta",
+    "horario": "15:45 as 16:35",
+    "disciplina": "ATENDIMENTO EDUCACIONAL ESPECIALIZADO",
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
+  },
+  {
+    "turma": "SALARECSR02",
+    "dia": "Segunda",
+    "horario": "16:35 as 17:25",
+    "disciplina": "ATENDIMENTO EDUCACIONAL ESPECIALIZADO",
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
+  },
+  {
+    "turma": "SALARECSR02",
+    "dia": "Quinta",
+    "horario": "16:35 as 17:25",
+    "disciplina": "ATENDIMENTO EDUCACIONAL ESPECIALIZADO",
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
+  },
+  {
+    "turma": "SALARECSR02",
+    "dia": "Segunda",
+    "horario": "17:25 as 18:15",
+    "disciplina": "ATENDIMENTO EDUCACIONAL ESPECIALIZADO",
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
+  },
+  {
+    "turma": "SALARECSR02",
+    "dia": "Quinta",
+    "horario": "17:25 as 18:15",
+    "disciplina": "ATENDIMENTO EDUCACIONAL ESPECIALIZADO",
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
+  },
+  {
+    "turma": "SALARECSR03",
+    "dia": "Segunda",
+    "horario": "18:00 as 18:50",
+    "disciplina": "ATENDIMENTO EDUCACIONAL ESPECIALIZADO",
+    "professor": "RENATA",
+    "matricula_professor": "09518556"
+  },
+  {
+    "turma": "SALARECSR03",
+    "dia": "Sexta",
+    "horario": "18:00 as 18:50",
+    "disciplina": "ATENDIMENTO EDUCACIONAL ESPECIALIZADO",
+    "professor": "RENATA",
+    "matricula_professor": "09518556"
+  },
+  {
+    "turma": "SALARECSR03",
+    "dia": "Segunda",
+    "horario": "18:50 as 19:40",
+    "disciplina": "ATENDIMENTO EDUCACIONAL ESPECIALIZADO",
+    "professor": "RENATA",
+    "matricula_professor": "09518556"
+  },
+  {
+    "turma": "SALARECSR03",
+    "dia": "Sexta",
+    "horario": "18:50 as 19:40",
+    "disciplina": "ATENDIMENTO EDUCACIONAL ESPECIALIZADO",
+    "professor": "RENATA",
+    "matricula_professor": "09518556"
+  },
+  {
+    "turma": "SALARECSR03",
+    "dia": "Segunda",
+    "horario": "19:40 as 20:30",
+    "disciplina": "ATENDIMENTO EDUCACIONAL ESPECIALIZADO",
+    "professor": "RENATA",
+    "matricula_professor": "09518556"
+  },
+  {
+    "turma": "SALARECSR03",
+    "dia": "Sexta",
+    "horario": "19:40 as 20:30",
+    "disciplina": "ATENDIMENTO EDUCACIONAL ESPECIALIZADO",
+    "professor": "RENATA",
+    "matricula_professor": "09518556"
+  },
+  {
+    "turma": "SALARECSR03",
+    "dia": "Segunda",
+    "horario": "20:45 as 21:35",
+    "disciplina": "ATENDIMENTO EDUCACIONAL ESPECIALIZADO",
+    "professor": "RENATA",
+    "matricula_professor": "09518556"
+  },
+  {
+    "turma": "SALARECSR03",
+    "dia": "Sexta",
+    "horario": "20:45 as 21:35",
+    "disciplina": "ATENDIMENTO EDUCACIONAL ESPECIALIZADO",
+    "professor": "RENATA",
+    "matricula_professor": "09518556"
+  },
+  {
+    "turma": "SALARECSR03",
+    "dia": "Segunda",
+    "horario": "21:35 as 22:25",
+    "disciplina": "ATENDIMENTO EDUCACIONAL ESPECIALIZADO",
+    "professor": "RENATA",
+    "matricula_professor": "09518556"
+  },
+  {
+    "turma": "SALARECSR03",
+    "dia": "Sexta",
+    "horario": "21:35 as 22:25",
+    "disciplina": "ATENDIMENTO EDUCACIONAL ESPECIALIZADO",
+    "professor": "RENATA",
+    "matricula_professor": "09518556"
+  },
+  {
+    "turma": "SALARECSR03",
+    "dia": "Segunda",
+    "horario": "22:25 as 23:15",
+    "disciplina": "ATENDIMENTO EDUCACIONAL ESPECIALIZADO",
+    "professor": "RENATA",
+    "matricula_professor": "09518556"
+  },
+  {
+    "turma": "SALARECSR03",
+    "dia": "Sexta",
+    "horario": "22:25 as 23:15",
+    "disciplina": "ATENDIMENTO EDUCACIONAL ESPECIALIZADO",
+    "professor": "RENATA",
+    "matricula_professor": "09518556"
   }
 ]
