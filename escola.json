@@ -356,8 +356,8 @@
     "dia": "Quinta",
     "horario": "07:10 as 08:00",
     "disciplina": "LETRAMENTO DIGITAL",
-    "professor": "STEPHANIE",
-    "matricula_professor": "09586041"
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
   },
   {
     "turma": "602",
@@ -396,8 +396,8 @@
     "dia": "Quinta",
     "horario": "08:00 as 08:50",
     "disciplina": "LETRAMENTO DIGITAL",
-    "professor": "STEPHANIE",
-    "matricula_professor": "09586041"
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
   },
   {
     "turma": "602",
@@ -436,8 +436,8 @@
     "dia": "Quinta",
     "horario": "09:05 as 09:55",
     "disciplina": "LETRAMENTO DIGITAL",
-    "professor": "STEPHANIE",
-    "matricula_professor": "09586041"
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
   },
   {
     "turma": "602",
@@ -476,8 +476,8 @@
     "dia": "Quinta",
     "horario": "09:55 as 10:45",
     "disciplina": "LETRAMENTO DIGITAL",
-    "professor": "STEPHANIE",
-    "matricula_professor": "09586041"
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
   },
   {
     "turma": "602",
@@ -628,8 +628,8 @@
     "dia": "Terca",
     "horario": "14:55 as 15:45",
     "disciplina": "ARTE",
-    "professor": "FRANCISCO",
-    "matricula_professor": "30904676"
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
   },
   {
     "turma": "602",
@@ -652,8 +652,8 @@
     "dia": "Sexta",
     "horario": "14:55 as 15:45",
     "disciplina": "ARTE",
-    "professor": "FRANCISCO",
-    "matricula_professor": "30904676"
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
   },
   {
     "turma": "701",
@@ -1884,8 +1884,8 @@
     "dia": "Quinta",
     "horario": "13:00 as 13:50",
     "disciplina": "ARTE",
-    "professor": "FRANCISCO",
-    "matricula_professor": "30904676"
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
   },
   {
     "turma": "802",
@@ -1924,8 +1924,8 @@
     "dia": "Quinta",
     "horario": "13:50 as 14:40",
     "disciplina": "ARTE",
-    "professor": "FRANCISCO",
-    "matricula_professor": "30904676"
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
   },
   {
     "turma": "802",
@@ -1938,6 +1938,14 @@
   {
     "turma": "802",
     "dia": "Segunda",
+    "horario": "14:55 as 15:45",
+    "disciplina": "LETRAMENTO DIGITAL",
+    "professor": "BENILDO",
+    "matricula_professor": "51467771/1"
+  },
+  {
+    "turma": "802",
+    "dia": "Quarta",
     "horario": "14:55 as 15:45",
     "disciplina": "LETRAMENTO DIGITAL",
     "professor": "BENILDO",
@@ -2116,16 +2124,16 @@
     "dia": "Terca",
     "horario": "10:45 as 11:35",
     "disciplina": "LÍNGUA PORTUGUESA",
-    "professor": "FRANCISCO",
-    "matricula_professor": "09580275"
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
   },
   {
     "turma": "901",
     "dia": "Quarta",
     "horario": "10:45 as 11:35",
     "disciplina": "LÍNGUA PORTUGUESA",
-    "professor": "FRANCISCO",
-    "matricula_professor": "09580275"
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
   },
   {
     "turma": "901",
@@ -2156,16 +2164,16 @@
     "dia": "Terca",
     "horario": "11:35 as 12:25",
     "disciplina": "LÍNGUA PORTUGUESA",
-    "professor": "FRANCISCO",
-    "matricula_professor": "09580275"
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
   },
   {
     "turma": "901",
     "dia": "Quarta",
     "horario": "11:35 as 12:25",
     "disciplina": "LÍNGUA PORTUGUESA",
-    "professor": "FRANCISCO",
-    "matricula_professor": "09580275"
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
   },
   {
     "turma": "901",
@@ -3284,8 +3292,8 @@
     "dia": "Sexta",
     "horario": "13:00 as 13:50",
     "disciplina": "LÍNGUA PORTUGUESA/LITERATURA",
-    "professor": "FRANCISCO",
-    "matricula_professor": "30904676"
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
   },
   {
     "turma": "2001",
@@ -3316,8 +3324,8 @@
     "dia": "Sexta",
     "horario": "13:50 as 14:40",
     "disciplina": "LÍNGUA PORTUGUESA/LITERATURA",
-    "professor": "FRANCISCO",
-    "matricula_professor": "30904676"
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
   },
   {
     "turma": "2001",
@@ -3380,8 +3388,8 @@
     "dia": "Sexta",
     "horario": "15:45 as 16:35",
     "disciplina": "LÍNGUA PORTUGUESA/LITERATURA",
-    "professor": "FRANCISCO",
-    "matricula_professor": "30904676"
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
   },
   {
     "turma": "3001",
@@ -3964,8 +3972,8 @@
     "dia": "Segunda",
     "horario": "13:00 as 13:50",
     "disciplina": "ARTE",
-    "professor": "FRANCISCO",
-    "matricula_professor": "09580275"
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
   },
   {
     "turma": "AP401",
@@ -3996,8 +4004,8 @@
     "dia": "Segunda",
     "horario": "13:50 as 14:40",
     "disciplina": "ARTE",
-    "professor": "FRANCISCO",
-    "matricula_professor": "09580275"
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
   },
   {
     "turma": "AP401",
@@ -4028,8 +4036,8 @@
     "dia": "Segunda",
     "horario": "14:55 as 15:45",
     "disciplina": "CF LÍNGUA PORTUGUESA",
-    "professor": "FRANCISCO",
-    "matricula_professor": "09580275"
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
   },
   {
     "turma": "AP401",
@@ -4068,8 +4076,8 @@
     "dia": "Segunda",
     "horario": "15:45 as 16:35",
     "disciplina": "CF LÍNGUA PORTUGUESA",
-    "professor": "FRANCISCO",
-    "matricula_professor": "09580275"
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
   },
   {
     "turma": "AP401",
@@ -4108,8 +4116,8 @@
     "dia": "Segunda",
     "horario": "16:35 as 17:25",
     "disciplina": "CF LÍNGUA PORTUGUESA",
-    "professor": "FRANCISCO",
-    "matricula_professor": "09580275"
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
   },
   {
     "turma": "AP401",
@@ -4140,16 +4148,16 @@
     "dia": "Sexta",
     "horario": "16:35 as 17:25",
     "disciplina": "CF LÍNGUA PORTUGUESA",
-    "professor": "FRANCISCO",
-    "matricula_professor": "09580275"
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
   },
   {
     "turma": "AP401",
     "dia": "Segunda",
     "horario": "17:25 as 18:15",
     "disciplina": "CF LÍNGUA PORTUGUESA",
-    "professor": "FRANCISCO",
-    "matricula_professor": "09580275"
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
   },
   {
     "turma": "AP401",
@@ -4180,8 +4188,8 @@
     "dia": "Sexta",
     "horario": "17:25 as 18:15",
     "disciplina": "CF LÍNGUA PORTUGUESA",
-    "professor": "FRANCISCO",
-    "matricula_professor": "09580275"
+    "professor": "SEM PROFESSOR",
+    "matricula_professor": "N/A"
   },
   {
     "turma": "ARTTEC01",
@@ -4196,8 +4204,8 @@
     "dia": "Sabado",
     "horario": "07:50 as 08:40",
     "disciplina": "ATIVIDADES PARA O DESENVOLVIMENTO TECNOLÓGICO",
-    "professor": "SEM PROFESSOR",
-    "matricula_professor": "N/A"
+    "professor": "STEPHANIE",
+    "matricula_professor": "09586041"
   },
   {
     "turma": "ARTTEC01",
@@ -4212,8 +4220,8 @@
     "dia": "Sabado",
     "horario": "08:40 as 09:30",
     "disciplina": "ATIVIDADES PARA O DESENVOLVIMENTO TECNOLÓGICO",
-    "professor": "SEM PROFESSOR",
-    "matricula_professor": "N/A"
+    "professor": "STEPHANIE",
+    "matricula_professor": "09586041"
   },
   {
     "turma": "ARTTEC01",
@@ -4228,8 +4236,8 @@
     "dia": "Sabado",
     "horario": "09:30 as 10:20",
     "disciplina": "ATIVIDADES PARA O DESENVOLVIMENTO TECNOLÓGICO",
-    "professor": "SEM PROFESSOR",
-    "matricula_professor": "N/A"
+    "professor": "STEPHANIE",
+    "matricula_professor": "09586041"
   },
   {
     "turma": "ARTTEC01",
@@ -4244,8 +4252,8 @@
     "dia": "Sabado",
     "horario": "10:20 as 11:10",
     "disciplina": "ATIVIDADES PARA O DESENVOLVIMENTO TECNOLÓGICO",
-    "professor": "SEM PROFESSOR",
-    "matricula_professor": "N/A"
+    "professor": "STEPHANIE",
+    "matricula_professor": "09586041"
   },
   {
     "turma": "ARTTEC01",
@@ -4260,8 +4268,8 @@
     "dia": "Sabado",
     "horario": "11:10 as 12:00",
     "disciplina": "ATIVIDADES PARA O DESENVOLVIMENTO TECNOLÓGICO",
-    "professor": "SEM PROFESSOR",
-    "matricula_professor": "N/A"
+    "professor": "STEPHANIE",
+    "matricula_professor": "09586041"
   },
   {
     "turma": "ARTTEC01",
@@ -4276,8 +4284,8 @@
     "dia": "Sabado",
     "horario": "12:00 as 12:50",
     "disciplina": "ATIVIDADES PARA O DESENVOLVIMENTO TECNOLÓGICO",
-    "professor": "SEM PROFESSOR",
-    "matricula_professor": "N/A"
+    "professor": "STEPHANIE",
+    "matricula_professor": "09586041"
   },
   {
     "turma": "ARTTEC01",
@@ -4292,8 +4300,8 @@
     "dia": "Sabado",
     "horario": "12:50 as 13:40",
     "disciplina": "ATIVIDADES PARA O DESENVOLVIMENTO TECNOLÓGICO",
-    "professor": "SEM PROFESSOR",
-    "matricula_professor": "N/A"
+    "professor": "STEPHANIE",
+    "matricula_professor": "09586041"
   },
   {
     "turma": "ARTTEC01",
@@ -4308,8 +4316,8 @@
     "dia": "Sabado",
     "horario": "13:40 as 14:30",
     "disciplina": "ATIVIDADES PARA O DESENVOLVIMENTO TECNOLÓGICO",
-    "professor": "SEM PROFESSOR",
-    "matricula_professor": "N/A"
+    "professor": "STEPHANIE",
+    "matricula_professor": "09586041"
   },
   {
     "turma": "ARTTEC01",
@@ -4324,8 +4332,8 @@
     "dia": "Sabado",
     "horario": "14:30 as 15:20",
     "disciplina": "ATIVIDADES PARA O DESENVOLVIMENTO TECNOLÓGICO",
-    "professor": "SEM PROFESSOR",
-    "matricula_professor": "N/A"
+    "professor": "STEPHANIE",
+    "matricula_professor": "09586041"
   },
   {
     "turma": "ARTTEC01",
@@ -4340,8 +4348,8 @@
     "dia": "Sabado",
     "horario": "15:20 as 16:10",
     "disciplina": "ATIVIDADES PARA O DESENVOLVIMENTO TECNOLÓGICO",
-    "professor": "SEM PROFESSOR",
-    "matricula_professor": "N/A"
+    "professor": "STEPHANIE",
+    "matricula_professor": "09586041"
   },
   {
     "turma": "ARTTEC01",
@@ -4356,8 +4364,8 @@
     "dia": "Sabado",
     "horario": "16:10 as 17:00",
     "disciplina": "ATIVIDADES PARA O DESENVOLVIMENTO TECNOLÓGICO",
-    "professor": "SEM PROFESSOR",
-    "matricula_professor": "N/A"
+    "professor": "STEPHANIE",
+    "matricula_professor": "09586041"
   },
   {
     "turma": "ARTTEC01",
@@ -4372,8 +4380,8 @@
     "dia": "Sabado",
     "horario": "17:00 as 17:50",
     "disciplina": "ATIVIDADES PARA O DESENVOLVIMENTO TECNOLÓGICO",
-    "professor": "SEM PROFESSOR",
-    "matricula_professor": "N/A"
+    "professor": "STEPHANIE",
+    "matricula_professor": "09586041"
   },
   {
     "turma": "EJA1",
@@ -4388,8 +4396,8 @@
     "dia": "Terca",
     "horario": "18:20 as 19:10",
     "disciplina": "LÍNGUA PORTUGUESA/LITERATURA",
-    "professor": "FRANCISCO",
-    "matricula_professor": "30904676"
+    "professor": "JUCELIA",
+    "matricula_professor": "09679614"
   },
   {
     "turma": "EJA1",
@@ -4484,8 +4492,8 @@
     "dia": "Quinta",
     "horario": "20:00 as 20:50",
     "disciplina": "LÍNGUA PORTUGUESA/LITERATURA",
-    "professor": "FRANCISCO",
-    "matricula_professor": "30904676"
+    "professor": "JUCELIA",
+    "matricula_professor": "09679614"
   },
   {
     "turma": "EJA1",
@@ -4516,8 +4524,8 @@
     "dia": "Quinta",
     "horario": "20:50 as 21:40",
     "disciplina": "LÍNGUA PORTUGUESA/LITERATURA",
-    "professor": "FRANCISCO",
-    "matricula_professor": "30904676"
+    "professor": "JUCELIA",
+    "matricula_professor": "09679614"
   },
   {
     "turma": "EJA1",
@@ -4572,8 +4580,8 @@
     "dia": "Quarta",
     "horario": "18:20 as 19:10",
     "disciplina": "LÍNGUA PORTUGUESA/LITERATURA",
-    "professor": "FRANCISCO",
-    "matricula_professor": "30904676"
+    "professor": "JUCELIA",
+    "matricula_professor": "09679614"
   },
   {
     "turma": "EJA2",
@@ -4668,8 +4676,8 @@
     "dia": "Terca",
     "horario": "20:50 as 21:40",
     "disciplina": "LÍNGUA PORTUGUESA/LITERATURA",
-    "professor": "FRANCISCO",
-    "matricula_professor": "30904676"
+    "professor": "JUCELIA",
+    "matricula_professor": "09679614"
   },
   {
     "turma": "EJA2",
@@ -4700,8 +4708,8 @@
     "dia": "Terca",
     "horario": "21:40 as 22:30",
     "disciplina": "LÍNGUA PORTUGUESA/LITERATURA",
-    "professor": "FRANCISCO",
-    "matricula_professor": "30904676"
+    "professor": "JUCELIA",
+    "matricula_professor": "09679614"
   },
   {
     "turma": "EJA2",
@@ -4772,8 +4780,8 @@
     "dia": "Quarta",
     "horario": "19:10 as 20:00",
     "disciplina": "LÍNGUA PORTUGUESA/LITERATURA",
-    "professor": "FRANCISCO",
-    "matricula_professor": "30904676"
+    "professor": "JUCELIA",
+    "matricula_professor": "09679614"
   },
   {
     "turma": "EJA3",
@@ -4844,8 +4852,8 @@
     "dia": "Quarta",
     "horario": "20:50 as 21:40",
     "disciplina": "LÍNGUA PORTUGUESA/LITERATURA",
-    "professor": "FRANCISCO",
-    "matricula_professor": "30904676"
+    "professor": "JUCELIA",
+    "matricula_professor": "09679614"
   },
   {
     "turma": "EJA3",
@@ -4884,8 +4892,8 @@
     "dia": "Quarta",
     "horario": "21:40 as 22:30",
     "disciplina": "LÍNGUA PORTUGUESA/LITERATURA",
-    "professor": "FRANCISCO",
-    "matricula_professor": "30904676"
+    "professor": "JUCELIA",
+    "matricula_professor": "09679614"
   },
   {
     "turma": "EJA3",
@@ -4948,8 +4956,8 @@
     "dia": "Terca",
     "horario": "19:10 as 20:00",
     "disciplina": "LÍNGUA PORTUGUESA/LITERATURA",
-    "professor": "FRANCISCO",
-    "matricula_professor": "30904676"
+    "professor": "JUCELIA",
+    "matricula_professor": "09679614"
   },
   {
     "turma": "EJA4",
@@ -4980,16 +4988,16 @@
     "dia": "Terca",
     "horario": "20:00 as 20:50",
     "disciplina": "LÍNGUA PORTUGUESA/LITERATURA",
-    "professor": "FRANCISCO",
-    "matricula_professor": "30904676"
+    "professor": "JUCELIA",
+    "matricula_professor": "09679614"
   },
   {
     "turma": "EJA4",
     "dia": "Quarta",
     "horario": "20:00 as 20:50",
     "disciplina": "LÍNGUA PORTUGUESA/LITERATURA",
-    "professor": "FRANCISCO",
-    "matricula_professor": "30904676"
+    "professor": "JUCELIA",
+    "matricula_professor": "09679614"
   },
   {
     "turma": "EJA4",
@@ -5062,102 +5070,6 @@
     "disciplina": "PROJETO DE VIDA",
     "professor": "ROBERTO",
     "matricula_professor": "09610254"
-  },
-  {
-    "turma": "SALARECSR02",
-    "dia": "Segunda",
-    "horario": "13:00 as 13:50",
-    "disciplina": "ATENDIMENTO EDUCACIONAL ESPECIALIZADO",
-    "professor": "SEM PROFESSOR",
-    "matricula_professor": "N/A"
-  },
-  {
-    "turma": "SALARECSR02",
-    "dia": "Quinta",
-    "horario": "13:00 as 13:50",
-    "disciplina": "ATENDIMENTO EDUCACIONAL ESPECIALIZADO",
-    "professor": "SEM PROFESSOR",
-    "matricula_professor": "N/A"
-  },
-  {
-    "turma": "SALARECSR02",
-    "dia": "Segunda",
-    "horario": "13:50 as 14:40",
-    "disciplina": "ATENDIMENTO EDUCACIONAL ESPECIALIZADO",
-    "professor": "SEM PROFESSOR",
-    "matricula_professor": "N/A"
-  },
-  {
-    "turma": "SALARECSR02",
-    "dia": "Quinta",
-    "horario": "13:50 as 14:40",
-    "disciplina": "ATENDIMENTO EDUCACIONAL ESPECIALIZADO",
-    "professor": "SEM PROFESSOR",
-    "matricula_professor": "N/A"
-  },
-  {
-    "turma": "SALARECSR02",
-    "dia": "Segunda",
-    "horario": "14:55 as 15:45",
-    "disciplina": "ATENDIMENTO EDUCACIONAL ESPECIALIZADO",
-    "professor": "SEM PROFESSOR",
-    "matricula_professor": "N/A"
-  },
-  {
-    "turma": "SALARECSR02",
-    "dia": "Quinta",
-    "horario": "14:55 as 15:45",
-    "disciplina": "ATENDIMENTO EDUCACIONAL ESPECIALIZADO",
-    "professor": "SEM PROFESSOR",
-    "matricula_professor": "N/A"
-  },
-  {
-    "turma": "SALARECSR02",
-    "dia": "Segunda",
-    "horario": "15:45 as 16:35",
-    "disciplina": "ATENDIMENTO EDUCACIONAL ESPECIALIZADO",
-    "professor": "SEM PROFESSOR",
-    "matricula_professor": "N/A"
-  },
-  {
-    "turma": "SALARECSR02",
-    "dia": "Quinta",
-    "horario": "15:45 as 16:35",
-    "disciplina": "ATENDIMENTO EDUCACIONAL ESPECIALIZADO",
-    "professor": "SEM PROFESSOR",
-    "matricula_professor": "N/A"
-  },
-  {
-    "turma": "SALARECSR02",
-    "dia": "Segunda",
-    "horario": "16:35 as 17:25",
-    "disciplina": "ATENDIMENTO EDUCACIONAL ESPECIALIZADO",
-    "professor": "SEM PROFESSOR",
-    "matricula_professor": "N/A"
-  },
-  {
-    "turma": "SALARECSR02",
-    "dia": "Quinta",
-    "horario": "16:35 as 17:25",
-    "disciplina": "ATENDIMENTO EDUCACIONAL ESPECIALIZADO",
-    "professor": "SEM PROFESSOR",
-    "matricula_professor": "N/A"
-  },
-  {
-    "turma": "SALARECSR02",
-    "dia": "Segunda",
-    "horario": "17:25 as 18:15",
-    "disciplina": "ATENDIMENTO EDUCACIONAL ESPECIALIZADO",
-    "professor": "SEM PROFESSOR",
-    "matricula_professor": "N/A"
-  },
-  {
-    "turma": "SALARECSR02",
-    "dia": "Quinta",
-    "horario": "17:25 as 18:15",
-    "disciplina": "ATENDIMENTO EDUCACIONAL ESPECIALIZADO",
-    "professor": "SEM PROFESSOR",
-    "matricula_professor": "N/A"
   },
   {
     "turma": "SALARECSR03",
